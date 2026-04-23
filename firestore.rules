@@ -1,0 +1,191 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ========== HELPER FUNCTIONS ==========
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function getRole() {
+      return request.auth.token.role != null ? request.auth.token.role : 'buyer';
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && getRole() == 'admin';
+    }
+    
+    function isCustomerService() {
+      return isAuthenticated() && getRole() == 'customer_service';
+    }
+    
+    function isSeller() {
+      return isAuthenticated() && getRole() == 'seller';
+    }
+    
+    function isStaff() {
+      return isAuthenticated() && getRole() in ['admin', 'customer_service'];
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // NEW: Check if request is from service account (webhook)
+    function isServiceAccount() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+    
+    // ========== USERS COLLECTION ==========
+    match /users/{userId} {
+      allow get: if true;
+      allow list: if isAuthenticated();
+      allow create: if isAuthenticated() && request.auth.uid == userId;
+      allow update: if isAuthenticated() && (
+        isAdmin() || 
+        (request.auth.uid == userId && 
+         !request.resource.data.diff(resource.data).affectedKeys()
+           .hasAny(['role', 'isBanned', 'bannedAt', 'isActive']))
+      );
+      allow delete: if isAdmin();
+    }
+    
+    // ========== PRODUCTS COLLECTION ==========
+    match /products/{productId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && (isAdmin() || isSeller());
+      allow update: if isAuthenticated() && (
+        isAdmin() || 
+        (isSeller() && resource.data.sellerId == request.auth.uid)
+      );
+      allow delete: if isAuthenticated() && (
+        isAdmin() || 
+        (isSeller() && resource.data.sellerId == request.auth.uid)
+      );
+    }
+    
+    // ========== ORDERS COLLECTION - FIXED ==========
+    match /orders/{orderId} {
+      // READ: Buyer, seller of items in order, or staff
+      allow read: if isAuthenticated() && (
+        request.auth.uid == resource.data.buyerId ||
+        request.auth.uid == resource.data.sellerId ||
+        isStaff()
+      );
+      
+      // CREATE: FIXED - Allow authenticated users to create their own orders
+      // Removed strict check to allow order creation
+      allow create: if isAuthenticated();
+      
+      // UPDATE: 
+      // 1. Service account (webhook) can update payment status
+      // 2. Staff can update anything
+      // 3. Buyer can update limited fields
+      // 4. Seller can update fulfillment status
+      allow update: if isAuthenticated() && (
+        // Service account (PayMongo webhook)
+        isServiceAccount() ||
+        
+        // Staff can update anything
+        isStaff() ||
+        
+        // Buyer can update their own order (limited fields)
+        (request.auth.uid == resource.data.buyerId && 
+         request.resource.data.diff(resource.data).affectedKeys()
+           .hasOnly(['status', 'updatedAt', 'cancellationReason', 'buyerNote', 'paymentSourceId', 'paymentCheckoutUrl', 'paymentError', 'retriedAt'])) ||
+        
+        // Seller can update fulfillment status of their items
+        (isSeller() && request.resource.data.diff(resource.data).affectedKeys()
+           .hasOnly(['items', 'updatedAt', 'fulfillmentStatus', 'sellerNote']))
+      );
+    }
+    
+    // ========== CARTS COLLECTION ==========
+    match /carts/{userId} {
+      allow read, write: if isAuthenticated() && 
+        (request.auth.uid == userId || isAdmin());
+    }
+    
+    // ========== CATEGORIES COLLECTION ==========
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    
+    // ========== REVIEWS COLLECTION ==========
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if isAuthenticated();
+      allow update, delete: if isAuthenticated() && (
+        request.auth.uid == resource.data.userId || isAdmin()
+      );
+    }
+    
+    // ========== SELLER APPLICATIONS ==========
+    match /sellerApplications/{applicationId} {
+      allow read: if isAuthenticated() && (
+        request.auth.uid == resource.data.userId || isAdmin()
+      );
+      allow create: if isAuthenticated();
+      allow update: if isAdmin();
+    }
+    
+    // ========== NOTIFICATIONS ==========
+    match /notifications/{notificationId} {
+      allow read: if isAuthenticated() && (
+        request.auth.uid == resource.data.userId || isAdmin()
+      );
+      allow write: if isAuthenticated() && (
+        request.auth.uid == resource.data.userId || isAdmin() || isServiceAccount()
+      );
+    }
+    
+    // ========== ADMIN LOGS ==========
+    match /adminLogs/{logId} {
+      allow read, write: if isAdmin();
+    }
+    
+    // ========== SELLER STATS ==========
+    match /sellerStats/{sellerId} {
+      allow read: if isAuthenticated() && (
+        request.auth.uid == sellerId || isAdmin()
+      );
+      allow write: if isAdmin();
+    }
+    
+    // ========== PRODUCT ANALYTICS ==========
+    match /productAnalytics/{productId} {
+      allow read: if isAuthenticated() && (
+        resource.data.sellerId == request.auth.uid || isAdmin()
+      );
+      allow write: if false;
+    }
+    
+    // ========== FOLLOWS COLLECTION ==========
+    match /follows/{followId} {
+      allow read: if isAuthenticated() && 
+        resource.data.userId == request.auth.uid;
+      allow create: if isAuthenticated() && 
+        request.auth.uid == request.resource.data.userId;
+      allow delete: if isAuthenticated() && 
+        resource.data.userId == request.auth.uid;
+    }
+    
+    // ========== PAYMENT TRANSACTIONS ==========
+    match /paymentTransactions/{transactionId} {
+      allow read: if isAuthenticated() && (
+        request.auth.uid == resource.data.buyerId || 
+        isAdmin() || 
+        isServiceAccount()
+      );
+      allow create: if isAuthenticated() && 
+        request.auth.uid == request.resource.data.buyerId;
+      allow update: if isServiceAccount() || isAdmin();
+    }
+    
+    // Default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,493 @@
+[debug] [2026-03-24T05:34:39.500Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:34:39.507Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2026-03-24T05:34:39.508Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:34:39.509Z] Platform:      win32
+[debug] [2026-03-24T05:34:39.510Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:34:39.511Z] Time:          Tue Mar 24 2026 13:34:39 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:34:39.511Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:34:39.520Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[debug] [2026-03-24T05:34:40.895Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-03-24T05:34:40.895Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[info] 
+[info] i  To change your preferences at any time, run `firebase logout` and `firebase login` again. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://accounts.google.com/o/oauth2/auth?client_id=563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com&scope=email%20openid%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloudplatformprojects.readonly%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Ffirebase%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform&response_type=code&state=720572008&redirect_uri=http%3A%2F%2Flocalhost%3A9005
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-03-24T05:35:01.209Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-03-24T05:35:01.209Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-03-24T05:35:02.470Z] <<< [apiv2][status] POST https://accounts.google.com/o/oauth2/token 200
+[debug] [2026-03-24T05:35:02.470Z] <<< [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[info] 
+[info] +  Success! Logged in as johnfritzizar01@gmail.com 
+[debug] [2026-03-24T05:35:13.211Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-03-24T05:35:23.548Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:35:23.552Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js use --add
+[debug] [2026-03-24T05:35:23.553Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:35:23.553Z] Platform:      win32
+[debug] [2026-03-24T05:35:23.553Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:35:23.554Z] Time:          Tue Mar 24 2026 13:35:23 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:35:23.554Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:35:24.001Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-24T05:35:24.002Z] > authorizing via signed-in user (johnfritzizar01@gmail.com)
+[debug] [2026-03-24T05:35:24.003Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:35:24.004Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:35:24.006Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-03-24T05:35:24.845Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-03-24T05:35:24.846Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+[info] Created alias ichigo for ichigo-885be.
+[info] Now using alias ichigo (ichigo-885be)
+[debug] [2026-03-24T05:35:44.319Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-03-24T05:36:12.618Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:36:12.623Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2026-03-24T05:36:12.623Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:36:12.623Z] Platform:      win32
+[debug] [2026-03-24T05:36:12.623Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:36:12.624Z] Time:          Tue Mar 24 2026 13:36:12 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:36:12.624Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:36:16.702Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-24T05:36:16.703Z] > authorizing via signed-in user (johnfritzizar01@gmail.com)
+[debug] [2026-03-24T05:36:16.704Z] [iam] checking project ichigo-885be for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-24T05:36:16.706Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:16.707Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:16.709Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions [none]
+[debug] [2026-03-24T05:36:16.709Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:16.709Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-24T05:36:17.877Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions 200
+[debug] [2026-03-24T05:36:17.877Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-24T05:36:17.878Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:17.878Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:17.878Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2026-03-24T05:36:17.878Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2026-03-24T05:36:19.185Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions 404
+[debug] [2026-03-24T05:36:19.186Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions {"error":{"code":404,"message":"Unknown service account","status":"NOT_FOUND"}}
+[debug] [2026-03-24T05:36:19.187Z] [functions] service account IAM check errored, deploy may fail: Request to https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions had HTTP Error: 404, Unknown service account {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":404,"message":"Unknown service account","status":"NOT_FOUND"}},"response":{"statusCode":404}},"exit":1,"message":"Request to https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions had HTTP Error: 404, Unknown service account","status":404}
+[debug] [2026-03-24T05:36:19.189Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:19.189Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:19.189Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/ichigo-885be [none]
+[debug] [2026-03-24T05:36:19.662Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/ichigo-885be 200
+[debug] [2026-03-24T05:36:19.663Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/ichigo-885be {"projectId":"ichigo-885be","projectNumber":"1080803196523","displayName":"ichigo","name":"projects/ichigo-885be","resources":{"hostingSite":"ichigo-885be"},"state":"ACTIVE","etag":"1_4a59d121-5d73-4779-94d3-3677032c4244"}
+[debug] [2026-03-24T05:36:19.665Z] Specified "public" directory "dist" does not exist; Deploy to Hosting site "ichigo-885be" may fail or be empty.
+[info] 
+[info] === Deploying to 'ichigo-885be'...
+[info] 
+[info] i  deploying firestore, functions, hosting 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-03-24T05:36:19.671Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:19.671Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:19.671Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/firestore.googleapis.com [none]
+[debug] [2026-03-24T05:36:19.671Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/firestore.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:21.110Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/firestore.googleapis.com 200
+[debug] [2026-03-24T05:36:21.110Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/firestore.googleapis.com [omitted]
+[info] +  firestore: required API firestore.googleapis.com is enabled 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-03-24T05:36:21.132Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:21.132Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:21.133Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) [none]
+[debug] [2026-03-24T05:36:22.423Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) 200
+[debug] [2026-03-24T05:36:22.423Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) {"name":"projects/ichigo-885be/databases/(default)","uid":"09a0ce44-c0c9-4d0f-ac4a-587259119d4e","createTime":"2026-03-23T03:18:49.708010Z","updateTime":"2026-03-23T03:18:49.708010Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-03-24T04:36:19.601641Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"II6Npb/ot5MDMJzirOCLtZMD"}
+[info] i  firestore: reading indexes from firestore.indexes.json... 
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-03-24T05:36:22.451Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:22.451Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:22.451Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test [none]
+[debug] [2026-03-24T05:36:22.451Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test [omitted]
+[debug] [2026-03-24T05:36:23.788Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test 200
+[debug] [2026-03-24T05:36:23.788Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test {"issues":[{"sourcePosition":{"fileName":"firestore.rules","line":19,"column":14,"currentOffset":529,"endOffset":545},"description":"Unused function: isCustomerService.","severity":"WARNING"}]}
+[warn] !  [W] 19:14 - Unused function: isCustomerService. 
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-03-24T05:36:23.792Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:23.792Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:23.792Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudresourcemanager.googleapis.com [none]
+[debug] [2026-03-24T05:36:23.792Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudresourcemanager.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:25.103Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudresourcemanager.googleapis.com 200
+[debug] [2026-03-24T05:36:25.104Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudresourcemanager.googleapis.com [omitted]
+[debug] [2026-03-24T05:36:25.161Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:25.162Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:25.162Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be [none]
+[debug] [2026-03-24T05:36:26.215Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be 200
+[debug] [2026-03-24T05:36:26.215Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be {"projectNumber":"1080803196523","projectId":"ichigo-885be","lifecycleState":"ACTIVE","name":"ichigo","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-03-23T03:17:39.542Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[debug] [2026-03-24T05:36:26.218Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:26.219Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:26.219Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:26.219Z] Checked if tokens are valid: true, expires at: 1774334101470
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[debug] [2026-03-24T05:36:26.220Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:26.221Z] Checked if tokens are valid: true, expires at: 1774334101470
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2026-03-24T05:36:26.221Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:26.222Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:26.222Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-03-24T05:36:26.222Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:26.224Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/runtimeconfig.googleapis.com [none]
+[debug] [2026-03-24T05:36:26.224Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/runtimeconfig.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:26.225Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com [none]
+[debug] [2026-03-24T05:36:26.225Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:26.226Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com [none]
+[debug] [2026-03-24T05:36:26.226Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:27.514Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/runtimeconfig.googleapis.com 200
+[debug] [2026-03-24T05:36:27.514Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2026-03-24T05:36:27.675Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com 200
+[debug] [2026-03-24T05:36:27.676Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com [omitted]
+[warn] !  functions: missing required API cloudfunctions.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:36:27.677Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:27.677Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:27.678Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com:enable [none]
+[debug] [2026-03-24T05:36:27.678Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:27.682Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com 200
+[debug] [2026-03-24T05:36:27.682Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com [omitted]
+[warn] !  functions: missing required API cloudbuild.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:36:27.682Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:27.683Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:27.683Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable [none]
+[debug] [2026-03-24T05:36:27.683Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:27.688Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com 200
+[debug] [2026-03-24T05:36:27.688Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com [omitted]
+[warn] !  artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:36:27.689Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:27.689Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:36:27.689Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable [none]
+[debug] [2026-03-24T05:36:27.689Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:36:29.012Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable 400
+[debug] [2026-03-24T05:36:29.012Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:36:29.019Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable 400
+[debug] [2026-03-24T05:36:29.019Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:36:29.141Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com:enable 200
+[debug] [2026-03-24T05:36:29.141Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudfunctions.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:36:34.027Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-03-24T05:37:06.083Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:37:06.091Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules
+[debug] [2026-03-24T05:37:06.092Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:37:06.092Z] Platform:      win32
+[debug] [2026-03-24T05:37:06.093Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:37:06.093Z] Time:          Tue Mar 24 2026 13:37:06 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:37:06.094Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:37:09.539Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-24T05:37:09.540Z] > authorizing via signed-in user (johnfritzizar01@gmail.com)
+[debug] [2026-03-24T05:37:09.541Z] [iam] checking project ichigo-885be for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-03-24T05:37:09.544Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:09.544Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:09.547Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions [none]
+[debug] [2026-03-24T05:37:09.547Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:37:09.547Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-03-24T05:37:10.663Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions 200
+[debug] [2026-03-24T05:37:10.663Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'ichigo-885be'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-03-24T05:37:10.671Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:10.671Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:10.671Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) [none]
+[debug] [2026-03-24T05:37:11.925Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) 200
+[debug] [2026-03-24T05:37:11.925Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) {"name":"projects/ichigo-885be/databases/(default)","uid":"09a0ce44-c0c9-4d0f-ac4a-587259119d4e","createTime":"2026-03-23T03:18:49.708010Z","updateTime":"2026-03-23T03:18:49.708010Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-03-24T04:37:09.104653Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IM7C8tbot5MDMJzirOCLtZMD"}
+[info] i  firestore: reading indexes from firestore.indexes.json... 
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-03-24T05:37:11.930Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:11.930Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:11.931Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test [none]
+[debug] [2026-03-24T05:37:11.931Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test [omitted]
+[debug] [2026-03-24T05:37:13.205Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test 200
+[debug] [2026-03-24T05:37:13.205Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test {"issues":[{"sourcePosition":{"fileName":"firestore.rules","line":19,"column":14,"currentOffset":529,"endOffset":545},"description":"Unused function: isCustomerService.","severity":"WARNING"}]}
+[warn] !  [W] 19:14 - Unused function: isCustomerService. 
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-03-24T05:37:13.208Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:13.208Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:13.209Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases pageSize=10&pageToken=
+[debug] [2026-03-24T05:37:14.434Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases 200
+[debug] [2026-03-24T05:37:14.434Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases {"releases":[{"name":"projects/ichigo-885be/releases/cloud.firestore","rulesetName":"projects/ichigo-885be/rulesets/bda7042b-5af1-4b85-af74-374fcf52acc4","createTime":"2026-03-23T03:18:52.274545Z","updateTime":"2026-03-24T05:16:05.173874Z"}]}
+[debug] [2026-03-24T05:37:14.434Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:14.435Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:14.435Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets/bda7042b-5af1-4b85-af74-374fcf52acc4 [none]
+[debug] [2026-03-24T05:37:15.653Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets/bda7042b-5af1-4b85-af74-374fcf52acc4 200
+[debug] [2026-03-24T05:37:15.654Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets/bda7042b-5af1-4b85-af74-374fcf52acc4 [omitted]
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-03-24T05:37:15.655Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:15.656Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:15.656Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets [none]
+[debug] [2026-03-24T05:37:15.656Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets [omitted]
+[debug] [2026-03-24T05:37:16.997Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets 200
+[debug] [2026-03-24T05:37:16.998Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be/rulesets {"name":"projects/ichigo-885be/rulesets/2d045a22-2e4e-448e-a083-d05954a7bf61","source":{"files":[{"content":"rules_version = '2';\r\nservice cloud.firestore {\r\n  match /databases/{database}/documents {\r\n    \r\n    // ========== HELPER FUNCTIONS ==========\r\n    function isAuthenticated() {\r\n      return request.auth != null;\r\n    }\r\n    \r\n    // Use auth token claims instead of document reads (MUCH FASTER)\r\n    function getRole() {\r\n      return request.auth.token.role != null ? request.auth.token.role : 'buyer';\r\n    }\r\n    \r\n    function isAdmin() {\r\n      return isAuthenticated() && getRole() == 'admin';\r\n    }\r\n    \r\n    function isCustomerService() {\r\n      return isAuthenticated() && getRole() == 'customer_service';\r\n    }\r\n    \r\n    function isSeller() {\r\n      return isAuthenticated() && getRole() == 'seller';\r\n    }\r\n    \r\n    function isStaff() {\r\n      return isAuthenticated() && getRole() in ['admin', 'customer_service'];\r\n    }\r\n    \r\n    // ========== USERS COLLECTION ==========\r\n    match /users/{userId} {\r\n      // Fast checks: token claims first, avoid get() when possible\r\n      allow read: if isAuthenticated() && (\r\n        request.auth.uid == userId ||      // Own profile - fastest check\r\n        isStaff() ||                       // Staff via token\r\n        (resource.data.role == 'seller' && resource.data.isActive == true)  // Public seller\r\n      );\r\n      \r\n      allow create: if isAuthenticated() && request.auth.uid == userId;\r\n      \r\n      // Only allow role updates via Admin SDK (setCustomUserClaims)\r\n      allow update: if isAuthenticated() && (\r\n        isAdmin() || \r\n        (request.auth.uid == userId && \r\n         !request.resource.data.diff(resource.data).affectedKeys()\r\n           .hasAny(['role', 'isBanned', 'bannedAt', 'isActive']))\r\n      );\r\n      \r\n      allow delete: if isAdmin();\r\n    }\r\n    \r\n    // ========== PRODUCTS COLLECTION ==========\r\n    match /products/{productId} {\r\n      allow read: if true;  // Public read\r\n      \r\n      // Separate create/update/delete for better performance tracking\r\n      allow create: if isAuthenticated() && (isAdmin() || isSeller());\r\n      allow update: if isAuthenticated() && (\r\n        isAdmin() || \r\n        (isSeller() && resource.data.sellerId == request.auth.uid)\r\n      );\r\n      allow delete: if isAuthenticated() && (\r\n        isAdmin() || \r\n        (isSeller() && resource.data.sellerId == request.auth.uid)\r\n      );\r\n    }\r\n    \r\n    // ========== ORDERS COLLECTION ==========\r\n    match /orders/{orderId} {\r\n      // Use auth.uid comparisons (fast) before role checks\r\n      allow read: if isAuthenticated() && (\r\n        request.auth.uid == resource.data.buyerId ||\r\n        request.auth.uid == resource.data.sellerId ||\r\n        isStaff()\r\n      );\r\n      \r\n      allow create: if isAuthenticated();\r\n      \r\n      allow update: if isAuthenticated() && (\r\n        request.auth.uid == resource.data.buyerId ||\r\n        request.auth.uid == resource.data.sellerId ||\r\n        isStaff()\r\n      );\r\n    }\r\n    \r\n    // ========== CARTS COLLECTION ==========\r\n    match /carts/{userId} {\r\n      // Simple, fast check\r\n      allow read, write: if isAuthenticated() && \r\n        (request.auth.uid == userId || isAdmin());\r\n    }\r\n    \r\n    // ========== CATEGORIES COLLECTION ==========\r\n    match /categories/{categoryId} {\r\n      allow read: if true;\r\n      allow write: if isAdmin();\r\n    }\r\n    \r\n    // ========== REVIEWS COLLECTION ==========\r\n    match /reviews/{reviewId} {\r\n      allow read: if true;\r\n      allow create: if isAuthenticated();\r\n      allow update, delete: if isAuthenticated() && (\r\n        request.auth.uid == resource.data.userId || isAdmin()\r\n      );\r\n    }\r\n    \r\n    // ========== SELLER APPLICATIONS ==========\r\n    match /sellerApplications/{applicationId} {\r\n      allow read: if isAuthenticated() && (\r\n        request.auth.uid == resource.data.userId || isAdmin()\r\n      );\r\n      allow create: if isAuthenticated();\r\n      allow update: if isAdmin();\r\n    }\r\n    \r\n    // ========== NOTIFICATIONS ==========\r\n    match /notifications/{notificationId} {\r\n      allow read: if isAuthenticated() && (\r\n        request.auth.uid == resource.data.userId || isAdmin()\r\n      );\r\n      allow write: if isAuthenticated() && (\r\n        request.auth.uid == resource.data.userId || isAdmin()\r\n      );\r\n    }\r\n    \r\n    // ========== ADMIN LOGS ==========\r\n    match /adminLogs/{logId} {\r\n      allow read, write: if isAdmin();\r\n    }\r\n    \r\n    // ========== SELLER STATS (for dashboard) ==========\r\n    match /sellerStats/{sellerId} {\r\n      allow read: if isAuthenticated() && (\r\n        request.auth.uid == sellerId || isAdmin()\r\n      );\r\n      allow write: if isAdmin();  // Written by Cloud Functions\r\n    }\r\n    \r\n    // ========== PRODUCT ANALYTICS ==========\r\n    match /productAnalytics/{productId} {\r\n      allow read: if isAuthenticated() && (\r\n        resource.data.sellerId == request.auth.uid || isAdmin()\r\n      );\r\n      allow write: if false;  // Only Cloud Functions\r\n    }\r\n    \r\n    // Default deny\r\n    match /{document=**} {\r\n      allow read, write: if false;\r\n    }\r\n  }\r\n}","name":"firestore.rules"}]},"createTime":"2026-03-24T05:37:14.159167Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-03-24T05:37:16.998Z] [rules] created ruleset projects/ichigo-885be/rulesets/2d045a22-2e4e-448e-a083-d05954a7bf61
+[debug] [2026-03-24T05:37:16.998Z] [rules] releasing cloud.firestore/(default) with ruleset projects/ichigo-885be/rulesets/2d045a22-2e4e-448e-a083-d05954a7bf61
+[debug] [2026-03-24T05:37:16.999Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:16.999Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:16.999Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases/cloud.firestore/(default) [none]
+[debug] [2026-03-24T05:37:16.999Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases/cloud.firestore/(default) {"release":{"name":"projects/ichigo-885be/releases/cloud.firestore/(default)","rulesetName":"projects/ichigo-885be/rulesets/2d045a22-2e4e-448e-a083-d05954a7bf61"}}
+[debug] [2026-03-24T05:37:18.341Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases/cloud.firestore/(default) 200
+[debug] [2026-03-24T05:37:18.341Z] <<< [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/ichigo-885be/releases/cloud.firestore/(default) {"name":"projects/ichigo-885be/releases/cloud.firestore","rulesetName":"projects/ichigo-885be/rulesets/2d045a22-2e4e-448e-a083-d05954a7bf61","createTime":"2026-03-23T03:18:52.274545Z","updateTime":"2026-03-24T05:37:15.497325Z"}
+[debug] [2026-03-24T05:37:18.342Z] [rules] updated release projects/ichigo-885be/releases/cloud.firestore
+[info] +  firestore: released rules firestore.rules to cloud.firestore 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/ichigo-885be/overview
+[debug] [2026-03-24T05:37:28.383Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-03-24T05:37:36.973Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:37:36.979Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:indexes
+[debug] [2026-03-24T05:37:36.981Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:37:36.981Z] Platform:      win32
+[debug] [2026-03-24T05:37:36.981Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:37:36.982Z] Time:          Tue Mar 24 2026 13:37:36 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:37:36.983Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:37:40.314Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-24T05:37:40.315Z] > authorizing via signed-in user (johnfritzizar01@gmail.com)
+[debug] [2026-03-24T05:37:40.315Z] [iam] checking project ichigo-885be for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-03-24T05:37:40.317Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:40.317Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:40.321Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions [none]
+[debug] [2026-03-24T05:37:40.321Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:37:40.321Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-03-24T05:37:41.461Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions 200
+[debug] [2026-03-24T05:37:41.462Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'ichigo-885be'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-03-24T05:37:41.484Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:41.484Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:41.484Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) [none]
+[debug] [2026-03-24T05:37:42.753Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) 200
+[debug] [2026-03-24T05:37:42.753Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) {"name":"projects/ichigo-885be/databases/(default)","uid":"09a0ce44-c0c9-4d0f-ac4a-587259119d4e","createTime":"2026-03-23T03:18:49.708010Z","updateTime":"2026-03-23T03:18:49.708010Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-03-24T04:37:39.929704Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"INv4y+Xot5MDMJzirOCLtZMD"}
+[info] i  firestore: reading indexes from firestore.indexes.json... 
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-03-24T05:37:42.757Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:42.758Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:42.758Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test [none]
+[debug] [2026-03-24T05:37:42.758Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test [omitted]
+[debug] [2026-03-24T05:37:43.364Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test 200
+[debug] [2026-03-24T05:37:43.364Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/ichigo-885be:test {"issues":[{"sourcePosition":{"fileName":"firestore.rules","line":19,"column":14,"currentOffset":529,"endOffset":545},"description":"Unused function: isCustomerService.","severity":"WARNING"}]}
+[warn] !  [W] 19:14 - Unused function: isCustomerService. 
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[info] i  firestore: deploying indexes... 
+[debug] [2026-03-24T05:37:43.367Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:43.367Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:43.367Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2026-03-24T05:37:44.618Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2026-03-24T05:37:44.618Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/-/indexes {"indexes":[{"name":"projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgJim14AK","queryScope":"COLLECTION","fields":[{"fieldPath":"sellerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"state":"READY","density":"SPARSE_ALL"},{"name":"projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgOjXh4EK","queryScope":"COLLECTION","fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"state":"READY","density":"SPARSE_ALL"},{"name":"projects/ichigo-885be/databases/(default)/collectionGroups/orders/indexes/CICAgJjF9oIK","queryScope":"COLLECTION","fields":[{"fieldPath":"sellerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"state":"READY","density":"SPARSE_ALL"},{"name":"projects/ichigo-885be/databases/(default)/collectionGroups/reviews/indexes/CICAgJiUpoMK","queryScope":"COLLECTION","fields":[{"fieldPath":"productId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"state":"READY","density":"SPARSE_ALL"},{"name":"projects/ichigo-885be/databases/(default)/collectionGroups/orders/indexes/CICAgJiUsZIK","queryScope":"COLLECTION","fields":[{"fieldPath":"buyerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"state":"READY","density":"SPARSE_ALL"}]}
+[debug] [2026-03-24T05:37:44.618Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:44.619Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:44.619Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2026-03-24T05:37:45.864Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2026-03-24T05:37:45.864Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/ichigo-885be/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[debug] [2026-03-24T05:37:45.864Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:45.864Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:45.865Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) [none]
+[debug] [2026-03-24T05:37:47.115Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) 200
+[debug] [2026-03-24T05:37:47.115Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default) {"name":"projects/ichigo-885be/databases/(default)","uid":"09a0ce44-c0c9-4d0f-ac4a-587259119d4e","createTime":"2026-03-23T03:18:49.708010Z","updateTime":"2026-03-23T03:18:49.708010Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-03-24T04:37:44.275477Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IMiW1efot5MDMJzirOCLtZMD"}
+[info] i  firestore: The following indexes are defined in your project but are not present in your firestore indexes file:
+	(products) -- (sellerId,ASCENDING) (createdAt,DESCENDING)  -- Density:SPARSE_ALL 
+	(reviews) -- (productId,ASCENDING) (createdAt,DESCENDING)  -- Density:SPARSE_ALL  
+[debug] [2026-03-24T05:37:50.544Z] Skipping existing index: {"collectionGroup":"products","queryScope":"COLLECTION","fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}]}
+[debug] [2026-03-24T05:37:50.545Z] Creating new index: {"collectionGroup":"products","queryScope":"COLLECTION","fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"category","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}]}
+[debug] [2026-03-24T05:37:50.545Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:50.545Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:50.545Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes [none]
+[debug] [2026-03-24T05:37:50.545Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes {"fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"category","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"queryScope":"COLLECTION"}
+[debug] [2026-03-24T05:37:52.037Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes 200
+[debug] [2026-03-24T05:37:52.037Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes {"name":"projects/ichigo-885be/databases/(default)/operations/S0U0ejdqSmdBQ0lDDCoDIGM1MDE5Nzk3YTAxYi1jY2M5LTkzYjQtNWVkMS04Y2UxMDFhMiQac2VuaWxlcGlwCQpBEg","metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.IndexOperationMetadata","startTime":"2026-03-24T05:37:49.102794Z","index":"projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgJj7z4EK","state":"INITIALIZING"}}
+[debug] [2026-03-24T05:37:52.038Z] Creating new index: {"collectionGroup":"products","queryScope":"COLLECTION","fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"sellerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}]}
+[debug] [2026-03-24T05:37:52.038Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:52.039Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:52.039Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes [none]
+[debug] [2026-03-24T05:37:52.039Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes {"fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"sellerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}],"queryScope":"COLLECTION"}
+[debug] [2026-03-24T05:37:53.459Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes 200
+[debug] [2026-03-24T05:37:53.459Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes {"name":"projects/ichigo-885be/databases/(default)/operations/S01vNzRpTmdBQ0lDDCoDIGZjNjczYmRiMTM3Ni1kNWM5LTI5NDQtNWM5Yy01NTcxMTQzNiQac2VuaWxlcGlwCQpBEg","metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.IndexOperationMetadata","startTime":"2026-03-24T05:37:50.568507Z","index":"projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgNi47oMK","state":"INITIALIZING"}}
+[debug] [2026-03-24T05:37:53.460Z] Skipping existing index: {"collectionGroup":"orders","queryScope":"COLLECTION","fields":[{"fieldPath":"buyerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}]}
+[debug] [2026-03-24T05:37:53.460Z] Skipping existing index: {"collectionGroup":"orders","queryScope":"COLLECTION","fields":[{"fieldPath":"sellerId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"},{"fieldPath":"__name__","order":"DESCENDING"}]}
+[info] i  firestore: Deleting 2 indexes... 
+[debug] [2026-03-24T05:37:53.461Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:53.461Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:53.461Z] >>> [apiv2][query] DELETE https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgJim14AK [none]
+[debug] [2026-03-24T05:37:54.853Z] <<< [apiv2][status] DELETE https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgJim14AK 200
+[debug] [2026-03-24T05:37:54.853Z] <<< [apiv2][body] DELETE https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/products/indexes/CICAgJim14AK {}
+[debug] [2026-03-24T05:37:54.853Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:54.853Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:37:54.854Z] >>> [apiv2][query] DELETE https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/reviews/indexes/CICAgJiUpoMK [none]
+[debug] [2026-03-24T05:37:56.296Z] <<< [apiv2][status] DELETE https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/reviews/indexes/CICAgJiUpoMK 200
+[debug] [2026-03-24T05:37:56.296Z] <<< [apiv2][body] DELETE https://firestore.googleapis.com/v1/projects/ichigo-885be/databases/(default)/collectionGroups/reviews/indexes/CICAgJiUpoMK {}
+[info] +  firestore: deployed indexes in firestore.indexes.json successfully for (default) database 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/ichigo-885be/overview
+[debug] [2026-03-24T05:38:06.317Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-03-24T05:38:14.874Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:38:14.883Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy --only functions
+[debug] [2026-03-24T05:38:14.884Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:38:14.884Z] Platform:      win32
+[debug] [2026-03-24T05:38:14.884Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:38:14.885Z] Time:          Tue Mar 24 2026 13:38:14 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:38:14.885Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:38:17.670Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-24T05:38:17.671Z] > authorizing via signed-in user (johnfritzizar01@gmail.com)
+[debug] [2026-03-24T05:38:17.671Z] [iam] checking project ichigo-885be for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2026-03-24T05:38:17.674Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:17.675Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:17.677Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions [none]
+[debug] [2026-03-24T05:38:17.678Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:38:17.678Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2026-03-24T05:38:18.771Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions 200
+[debug] [2026-03-24T05:38:18.772Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2026-03-24T05:38:18.772Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:18.772Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:18.773Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2026-03-24T05:38:18.773Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2026-03-24T05:38:20.029Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2026-03-24T05:38:20.030Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[info] 
+[info] === Deploying to 'ichigo-885be'...
+[info] 
+[info] i  deploying functions 
+[debug] [2026-03-24T05:38:20.037Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:20.037Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:20.038Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be [none]
+[debug] [2026-03-24T05:38:21.100Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be 200
+[debug] [2026-03-24T05:38:21.100Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be {"projectNumber":"1080803196523","projectId":"ichigo-885be","lifecycleState":"ACTIVE","name":"ichigo","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-03-23T03:17:39.542Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[debug] [2026-03-24T05:38:21.108Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:21.109Z] Checked if tokens are valid: true, expires at: 1774334101470
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2026-03-24T05:38:21.111Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:21.111Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:21.111Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com [none]
+[debug] [2026-03-24T05:38:21.111Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:38:21.113Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com [none]
+[debug] [2026-03-24T05:38:21.113Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:38:22.499Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com 200
+[debug] [2026-03-24T05:38:22.500Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com [omitted]
+[warn] !  artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:38:22.501Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:22.501Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:22.501Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable [none]
+[debug] [2026-03-24T05:38:22.501Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:38:22.572Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com 200
+[debug] [2026-03-24T05:38:22.573Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com [omitted]
+[warn] !  functions: missing required API cloudbuild.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:38:22.573Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:22.573Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:38:22.573Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable [none]
+[debug] [2026-03-24T05:38:22.574Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:38:23.829Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable 400
+[debug] [2026-03-24T05:38:23.829Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:38:23.943Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable 400
+[debug] [2026-03-24T05:38:23.943Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:38:28.842Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-03-24T05:43:43.277Z] ----------------------------------------------------------------------
+[debug] [2026-03-24T05:43:43.293Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy --only functions
+[debug] [2026-03-24T05:43:43.295Z] CLI Version:   15.11.0
+[debug] [2026-03-24T05:43:43.296Z] Platform:      win32
+[debug] [2026-03-24T05:43:43.296Z] Node Version:  v22.19.0
+[debug] [2026-03-24T05:43:43.297Z] Time:          Tue Mar 24 2026 13:43:43 GMT+0800 (Philippine Standard Time)
+[debug] [2026-03-24T05:43:43.298Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-24T05:43:47.878Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-24T05:43:47.879Z] > authorizing via signed-in user (johnfritzizar01@gmail.com)
+[debug] [2026-03-24T05:43:47.879Z] [iam] checking project ichigo-885be for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2026-03-24T05:43:47.882Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:47.882Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:47.886Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions [none]
+[debug] [2026-03-24T05:43:47.886Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:43:47.887Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2026-03-24T05:43:49.093Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions 200
+[debug] [2026-03-24T05:43:49.093Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2026-03-24T05:43:49.093Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:49.094Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:49.094Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2026-03-24T05:43:49.094Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2026-03-24T05:43:50.374Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2026-03-24T05:43:50.375Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/ichigo-885be/serviceAccounts/ichigo-885be@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[info] 
+[info] === Deploying to 'ichigo-885be'...
+[info] 
+[info] i  deploying functions 
+[debug] [2026-03-24T05:43:50.382Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:50.382Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:50.383Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be [none]
+[debug] [2026-03-24T05:43:51.429Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be 200
+[debug] [2026-03-24T05:43:51.429Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/ichigo-885be {"projectNumber":"1080803196523","projectId":"ichigo-885be","lifecycleState":"ACTIVE","name":"ichigo","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-03-23T03:17:39.542Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[debug] [2026-03-24T05:43:51.434Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:51.434Z] Checked if tokens are valid: true, expires at: 1774334101470
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2026-03-24T05:43:51.435Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:51.435Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:51.435Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com [none]
+[debug] [2026-03-24T05:43:51.435Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:43:51.436Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com [none]
+[debug] [2026-03-24T05:43:51.436Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:43:52.213Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com 200
+[debug] [2026-03-24T05:43:52.213Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com [omitted]
+[warn] !  functions: missing required API cloudbuild.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:43:52.215Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:52.215Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:52.215Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable [none]
+[debug] [2026-03-24T05:43:52.216Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:43:52.811Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com 200
+[debug] [2026-03-24T05:43:52.812Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com [omitted]
+[warn] !  artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now... 
+[debug] [2026-03-24T05:43:52.813Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:52.813Z] Checked if tokens are valid: true, expires at: 1774334101470
+[debug] [2026-03-24T05:43:52.813Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable [none]
+[debug] [2026-03-24T05:43:52.813Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable  x-goog-user-project=ichigo-885be
+[debug] [2026-03-24T05:43:53.524Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable 400
+[debug] [2026-03-24T05:43:53.524Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/cloudbuild.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:43:54.086Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable 400
+[debug] [2026-03-24T05:43:54.086Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/ichigo-885be/services/artifactregistry.googleapis.com:enable [omitted]
+[debug] [2026-03-24T05:43:58.543Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\ihs102\AppData\Roaming\nvm\v22.19.0\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
